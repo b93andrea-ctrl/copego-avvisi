@@ -1,9 +1,9 @@
 {
-  "fingerprint": "nessun-avviso",
-  "notification_id": null,
-  "notification_date": null,
-  "last_modified": null,
-  "last_changed": "2026-12-24T17:37:06+00:00",
+  "fingerprint": "2d113acd8afc60e1ad501ab57c9ac2d19da6f579a8c645e2cd19648a1cda7856",
+  "notification_id": 2770,
+  "notification_date": "2026-12-25",
+  "last_modified": "2026-12-24T19:35:46Z",
+  "last_changed": "2026-12-24T19:38:26+00:00",
   "last_checked": "2026-11-12T08:02:23+00:00",
   "fingerprint_version": 2
 }
